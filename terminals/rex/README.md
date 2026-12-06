@@ -23,9 +23,9 @@ iPhone、iPad 版在 App Store 搜 Rex，需要 iOS 26 及以上。
 
 ## 配置
 
-外观和 [Ghostty](../ghostty/) 保持一致。Rex 的字体和配色存在 App 设置里，不在配置文件里，所以在设置（`Cmd+,`）里点：
+字体和配色和 [Ghostty](../ghostty/) 保持一致，字号大一些。Rex 的字体和配色存在 App 设置里，不在配置文件里，所以在设置（`Cmd+,`）里点：
 
-- **字体**：Terminal → Typography，Terminal font 选 `Maple Mono NF CN`，Font size 填 15。
+- **字体**：Terminal → Typography，Terminal font 选 `Maple Mono NF CN`，Font size 填 17（Ghostty 是 15，在 Rex 里看着偏小）。用 `Cmd+=` 放大过的标签页会单独记一个字号，不跟默认值走，按 `Cmd+0` 恢复成默认。
 - **配色**：Themes → Import Theme，导入同目录 [`themes/`](themes/) 下的两个文件；然后 Light Mode 选 GitHub Light Default、Dark Mode 选 GitHub Dark Default，跟随系统切换。这两个文件复制自 Ghostty 1.4.0 自带的主题（源自 [iTerm2-Color-Schemes](https://github.com/mbadolato/iTerm2-Color-Schemes)，MIT 许可），颜色和 Ghostty 里一模一样。
 - **接入 Claude Code**：在 Rex 的终端里执行 `rex skill setup`。之后 Claude Code 能自己开标签页、分屏、读其他面板的输出。
 - **手机、iPad**：设置是每台设备各管各的，要在手机上另设。Terminal Font 选 `JetBrains Mono`，Font Size 填 15；Light Theme 选 Lavender Postcard，这是 Rex 自带的浅色紫调主题，不用导入。手机版只能选 Rex 自带的几款字体，没有 Maple Mono，JetBrains Mono 的观感最接近。
