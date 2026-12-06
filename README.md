@@ -14,5 +14,7 @@
 | 类别 | 条目 | 说明 |
 |---|---|---|
 | 终端 | [Ghostty](terminals/ghostty/) | 快、原生 macOS 界面、开箱即用 |
+| 终端 | [Rex](terminals/rex/) | Ghostty 作者的新终端：侧边栏看清每个 agent 的状态，会话常驻，手机和 iPad 能接着用 |
 | 字体 | [Maple Mono NF CN](fonts/maple-mono-nf-cn/) | 中英文等宽对齐的编程字体，中文正好两格宽 |
+| 网络 | [Tailscale](network/tailscale/) | 把自己的设备连成私有网络；配合 Rex 在手机、iPad 上远程用 Mac |
 | Claude Code 插件 | [usage-line](claude-code-plugins/usage-line/) | 自制 mod：输入框上方两行显示多账号用量、重置倒计时、离自动压缩还有多远 |
