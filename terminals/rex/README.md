@@ -40,6 +40,8 @@ iPhone、iPad 版在 App Store 搜 Rex，需要 iOS 26 及以上。
 
 用的时候 Mac 不能睡眠。手机上的代理 App 照常开；Rex 里的 Use This Device's VPN 保持关闭更流畅（直连 Mac，不绕代理），只在连不上时打开试试。
 
+**用手机前，先在 Mac 上按 Cmd+Q 退出 Rex。** 一个面板同一时间只有一个尺寸，以它的"主人"设备为准。Mac 上的 Rex 开着时，主人是 Mac，手机只能套用 Mac 的宽度，排版会显得很怪，边距也大。Mac 上退出 Rex 后，里面的程序照跑，主人换成手机，画面就按手机的宽度重排。可以在 Rex 的终端里用 `rex block call -b "$REX_BLOCK" size` 查看：`owner` 是当前的主人（为空表示没有设备占着），`columns` 是现在的宽度。
+
 ## 注意：Cmd+Q 不会停掉里面的程序
 
 Rex 分成窗口和后台服务两部分。Cmd+Q 只关窗口，后台服务和里面的程序（包括 Claude Code）继续跑，还在消耗额度。
