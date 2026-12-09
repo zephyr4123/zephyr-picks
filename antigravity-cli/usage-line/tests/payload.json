@@ -1,0 +1,57 @@
+{
+  "cwd": "/home/user/project",
+  "session_id": "",
+  "conversation_id": "",
+  "model": {
+    "id": "Gemini 4 Carbon (Medium)",
+    "display_name": "Gemini 4 Carbon (Medium)",
+    "effort": "medium"
+  },
+  "workspace": {
+    "current_dir": "/home/user/project",
+    "project_dir": "/home/user/project"
+  },
+  "version": "1.5.27",
+  "context_window": {
+    "total_input_tokens": 0,
+    "total_output_tokens": 0,
+    "context_window_size": 1048576,
+    "used_percentage": 0,
+    "remaining_percentage": 100,
+    "current_usage": null
+  },
+  "exceeds_200k_tokens": null,
+  "product": "antigravity",
+  "quota": {
+    "3p-5h": {
+      "remaining_fraction": 0.66752845,
+      "reset_time": "2026-12-09T20:11:35Z",
+      "reset_in_seconds": 14913
+    },
+    "3p-weekly": {
+      "remaining_fraction": 0.8337642,
+      "reset_time": "2026-12-16T15:11:35Z",
+      "reset_in_seconds": 601713
+    },
+    "gemini-5h": {
+      "remaining_fraction": 0.5171876,
+      "reset_time": "2026-12-09T19:55:37Z",
+      "reset_in_seconds": 13955
+    },
+    "gemini-weekly": {
+      "remaining_fraction": 0.8750457,
+      "reset_time": "2026-12-16T14:55:37Z",
+      "reset_in_seconds": 600755
+    }
+  },
+  "agent_state": "idle",
+  "vcs": {
+    "type": "git"
+  },
+  "cycle_mode": "auto",
+  "sandbox": {
+    "enabled": false
+  },
+  "plan_tier": "Google AI Pro",
+  "terminal_width": 166
+}
